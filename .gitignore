@@ -1,0 +1,38 @@
+# IDE / Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Operating System Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Backend (Python & FastAPI)
+**/backend/.venv/
+**/backend/venv/
+**/backend/env/
+**/backend/databse.db
+**/backend/.env
+**/backend/__pycache__/
+**/backend/*.py[cod]
+**/backend/build/
+**/backend/dist/
+**/backend/*.egg-info/
+
+# Frontend (Node & React)
+**/frontend/node_modules/
+**/frontend/dist/
+**/frontend/.env
+**/frontend/.env.local
+**/frontend/.env.development.local
+**/frontend/.env.test.local
+**/frontend/.env.production.local
+**/frontend/npm-debug.log*
+**/frontend/yarn-debug.log*
+**/frontend/yarn-error.log*
+**/frontend/pnpm-debug.log*
