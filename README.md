@@ -1,4 +1,4 @@
-# Choose Your Own Adventure AI Game
+# AI Story Generator#
 
 An interactive, AI-powered choose-your-own-adventure game built with **FastAPI** (Python) on the backend and **React** (Vite) on the frontend. The application uses **LangChain** and **OpenAI (GPT-4o-mini)** to dynamically generate branching narrative paths and endings based on a theme provided by the user.
 
